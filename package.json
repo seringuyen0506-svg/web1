@@ -1,0 +1,24 @@
+{
+  "name": "do-cua-dan-choi",
+  "version": "1.0.0",
+  "description": "Website Đồ Của Dân Chơi - Chất chơi không chờ đợi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9",
+    "multer": "^1.4.5-lts.1",
+    "lowdb": "^6.0.1",
+    "express-session": "^1.17.3",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["gaming", "products", "catalog"],
+  "author": "",
+  "license": "MIT"
+}
